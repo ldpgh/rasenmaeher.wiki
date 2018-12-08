@@ -1,4 +1,4 @@
-# Bottom Vision setup SMD i0805/m2012 
+# OpenCV Pipeline Sequence SMD i0805/m2012 
 ## ImageRead
 - get the image from the camera
 - color: RGB
